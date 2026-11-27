@@ -10,11 +10,11 @@ pipeline {
     }
 
     stages {
-        stage('Checkout') {
-            steps {
-                git 'https://github.com/AMANTEMBHARE/eks-cluster-deployment.git'
-            }
-        }
+        // stage('Checkout') {
+        //     steps {
+        //         git 'https://github.com/AMANTEMBHARE/eks-cluster-deployment.git'
+        //     }
+        // }
     
         stage ("terraform init") {
             steps {
